@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abhay Kumar Jha - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">Abhay Kumar Jha</div>
+        <button id="menu-btn">☰</button>
+        <ul id="menu">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button id="theme-btn">Dark</button>
+    </nav>
+
+    <section id="home" class="hero">
+        <img src="image.png" alt="My Photo">
+        <h1>Hi, I am Abhay Kumar Jha</h1>
+        <h2>I am a <span id="typing"></span></h2>
+        <p>I am a Web Developer from Kolkata, West Bengal. I love to make simple and clean websites.</p>
+        <button onclick="downloadResume()">Download My Resume</button>
+    </section>
+
+    <section id="about" class="about">
+        <h2>About Me</h2>
+        <p>My name is Abhay Kumar Jha. I am from Kolkata. I am currently learning web development and python programming. I am doing intership at Oasis Infobyte.</p>
+        <p>In free time I like to watch coding videos and try new things.</p>
+    </section>
+
+    <section id="skills" class="skills">
+        <h2>My Skills</h2>
+        <div class="skill-box">
+            <div class="skill-card">
+                <h3>HTML</h3>
+                <p>I can make sturcture of any website using HTML.</p>
+            </div>
+            <div class="skill-card">
+                <h3>CSS</h3>
+                <p>I can design website and make it responsive for mobile.</p>
+            </div>
+            <div class="skill-card">
+                <h3>JavaScript</h3>
+                <p>I can add typing effect, dark mode and menu using js.</p>
+            </div>
+            <div class="skill-card">
+                <h3>Python</h3>
+                <p>I am learning python. I made BMI Calculator and password generator.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <h2>My Projects</h2>
+        <div class="project-box">
+            <div class="project-card">
+                <h3>1. Landing Page - Chai Point</h3>
+                <p>A landing page for a chai shop. Made using HTML and CSS.</p>
+                <a href="#">View Project</a>
+            </div>
+            <div class="project-card">
+                <h3>2. BMI Calculator</h3>
+                <p>A python project which calculates BMI from height and weight.</p>
+                <a href="#">View Project</a>
+            </div>
+            <div class="project-card">
+                <h3>3. Temperature Converter</h3>
+                <p>A web project to convert Celsius to Fahrenheit and vice versa.</p>
+                <a href="#">View Project</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Conatct Me</h2>
+        <p>Email: jhaabhay97088@gmail.com</p>
+        <p>Phone: 9708829220</p>
+        <p>Location: Agarpara, Kolkata, West Bengal</p>
+        <p>GitHub: github.com/jhaabhay7667-cyber</p>
+        <br>
+        <form onsubmit="sendMessage(event)">
+            <input type="text" id="name" placeholder="Your Name" required<br><br>
+            <input type="email" id="email" placeholder="Your Email" required<br><br>
+            <textarea id="msg" placeholder="Your Message" required></textarea><br><br>
+            <button type="submit">Send Message</button>
+        </form>
+        <p id="form-msg"></p>
+    </section>
+
+    <footer>
+        <p>Made by Abhay Kumar Jha | Oasis Infobyte - Web development Task2</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
